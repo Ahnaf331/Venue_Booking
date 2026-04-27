@@ -1,0 +1,6 @@
+.git
+*.md
+.env
+*.test
+*.log
+tmp/
